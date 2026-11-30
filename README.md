@@ -1,4 +1,4 @@
-# 🩺 DocDashboard
+#  DocDashboard
 
 A doctor management web app built with **ASP.NET Core 8** and **Blazor Server**, backed by **MongoDB**. Doctors can register with their personal and professional details, log in with their phone number, and view or edit their profile from a personal dashboard.
 
@@ -6,7 +6,7 @@ The solution has two separate projects: a REST API (`doc`) that handles the data
 
 ---
 
-## 📑 Table of Contents
+##  Table of Contents
 
 - [Features](#-features)
 - [Tech Stack](#-tech-stack)
@@ -20,20 +20,20 @@ The solution has two separate projects: a REST API (`doc`) that handles the data
 
 ---
 
-## ✨ Features
+##  Features
 
-- 📝 **Two-step registration form**: personal information first (name, gender, age, email), then professional information (specialization, department, phone, experience, consultation fee), with validation on required fields
-- 🔑 **Phone-number login**: a doctor enters their phone number and the app looks up their record through the API
-- 👨‍⚕️ **Doctor dashboard** with a collapsible sidebar showing the full profile
-- ✏️ **Edit profile**: update your details in place and save them back to the database
-- 🚪 **Logout**
-- 📅 **Schedule and Patients sections** on the dashboard (currently static placeholder content, see [Current Limitations](#-current-limitations))
-- 📚 **Swagger UI** for exploring and testing the API in development
-- 🌐 **CORS configured** so the frontend can call the API from the browser
+-  **Two-step registration form**: personal information first (name, gender, age, email), then professional information (specialization, department, phone, experience, consultation fee), with validation on required fields
+-  **Phone-number login**: a doctor enters their phone number and the app looks up their record through the API
+-  **Doctor dashboard** with a collapsible sidebar showing the full profile
+-  **Edit profile**: update your details in place and save them back to the database
+-  **Logout**
+-  **Schedule and Patients sections** on the dashboard (currently static placeholder content, see [Current Limitations](#-current-limitations))
+-  **Swagger UI** for exploring and testing the API in development
+-  **CORS configured** so the frontend can call the API from the browser
 
 ---
 
-## 🛠 Tech Stack
+##  Tech Stack
 
 | Layer | Technology |
 | ----- | ---------- |
@@ -44,7 +44,7 @@ The solution has two separate projects: a REST API (`doc`) that handles the data
 
 ---
 
-## 🧠 How It Works
+##  How It Works
 
 ```
 Blazor Server frontend  ──HTTP/JSON──▶  ASP.NET Core Web API  ──MongoDB.Driver──▶  MongoDB
@@ -65,7 +65,7 @@ Database settings are read from the `DoctorDatabaseSettings` section of `appsett
 
 ---
 
-## 🔌 API Endpoints
+##  API Endpoints
 
 Base route: `/api/doctors`
 
@@ -80,7 +80,7 @@ Base route: `/api/doctors`
 
 ---
 
-## 🗃 Data Model
+##  Data Model
 
 Each doctor is stored as a MongoDB document with these fields:
 
@@ -100,7 +100,7 @@ Each doctor is stored as a MongoDB document with these fields:
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 DocDashboard/
@@ -131,7 +131,7 @@ DocDashboard/
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 
@@ -150,7 +150,7 @@ In `doc/doc/appsettings.json`, set your own MongoDB details:
 }
 ```
 
-> ⚠️ Never commit a real connection string to GitHub. Use [.NET User Secrets](https://learn.microsoft.com/aspnet/core/security/app-secrets) or environment variables instead.
+>  Never commit a real connection string to GitHub. Use [.NET User Secrets](https://learn.microsoft.com/aspnet/core/security/app-secrets) or environment variables instead.
 
 ### 2. Run the API
 
@@ -172,7 +172,7 @@ The frontend runs on `http://localhost:5230` and expects the API at `http://loca
 
 ---
 
-## ⚠️ Current Limitations
+##  Current Limitations
 
 This project is a work in progress. Known gaps:
 
@@ -183,10 +183,8 @@ This project is a work in progress. Known gaps:
 
 ---
 
-## 👤 Author
+##  Author
 
 - GitHub: [@Ta-Batool](https://github.com/Ta-Batool)
 
 ---
-
-⭐ If you found this project useful, consider giving it a star!
