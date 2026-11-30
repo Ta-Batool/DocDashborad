@@ -16,7 +16,6 @@ The solution has two separate projects: a REST API (`doc`) that handles the data
 - [Project Structure](#-project-structure)
 - [Getting Started](#-getting-started)
 - [Current Limitations](#-current-limitations)
-- [Author](#-author)
 
 ---
 
@@ -180,11 +179,5 @@ This project is a work in progress. Known gaps:
 - **Schedule and Patients** on the dashboard show placeholder entries, not real data
 - **API address is hard-coded** in the frontend (`http://localhost:5058/`), so it needs changing before any deployment
 - **No unit tests** yet
-
----
-
-##  Author
-
-- GitHub: [@Ta-Batool](https://github.com/Ta-Batool)
 
 ---
